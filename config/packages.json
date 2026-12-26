@@ -1,0 +1,5 @@
+{
+  "xa-charts": [
+    "^XA-Charts-.+-(?:Portable|Setup)(?:-[a-z0-9]+)*\\.(?:zip|exe|msi|msix)$"
+  ]
+}
