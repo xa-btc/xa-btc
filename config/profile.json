@@ -1,0 +1,60 @@
+{
+  "intro": "I build Windows apps and developer tools for trading, automation, and AI workflows.",
+  "links": {
+    "XA Charts": "https://xacharts.com/",
+    "XA Docs": "https://xadocs.com/",
+
+    "Repos": "https://github.com/xa-btc?tab=repositories"
+  },
+  "sections": {
+    "banner": true,
+    "intro": true,
+    "links": true,
+    "projects": true,
+    "calendar": true,
+    "stats": true,
+    "languages": true,
+    "recent": true
+  },
+  "exclude": [
+    "xa-btc"
+  ],
+  "featured": [
+    [
+      "xa-charts",
+      "XA Charts",
+      "Crypto charts, alerts and paper trading",
+      "M4 2v5m0 9v6M1 7h6v9H1zM15 1v3m0 9v7M12 4h6v9h-6z"
+    ],
+    [
+      "xa-codex-lb",
+      "XA Codex LB",
+      "Codex load balancing and usage tracking",
+      "M8 1h6v5H8zM11 6v5M3 16v-5h16v5M1 16h5v5H1zM16 16h5v5h-5z"
+    ],
+    [
+      "xa-devhub",
+      "XA DevHub",
+      "Local workspaces for builds and tickets",
+      "M1 3h20v16H1zM5 8l3 3-3 3m6 0h5"
+    ],
+    [
+      "xa-browser-extensions",
+      "XA Extensions",
+      "A directory of XA extensions for Brave",
+      "M1 11a10 10 0 1 0 20 0a10 10 0 1 0-20 0M1 11h20M11 1q-9 10 0 20q9-10 0-20"
+    ],
+    [
+      "xa-wallet-generator",
+      "XA Wallet Generator",
+      "Local Bitcoin, Solana and Ethereum wallets",
+      "M20 9V6H2Q1 2 5 2h12v4M2 6v14h18v-6M14 9h7v5h-7z"
+    ],
+    [
+      ".skills",
+      "XA Skills",
+      "Codex workflows for development and review",
+      "M4 4h14v14H4zM8 8h6v6H8zM8 1v3m6-3v3M8 18v3m6-3v3M1 8h3m-3 6h3m14-6h3m-3 6h3"
+    ]
+  ]
+}
