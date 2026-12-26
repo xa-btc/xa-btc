@@ -3,7 +3,6 @@
   "links": {
     "XA Charts": "https://xacharts.com/",
     "XA Docs": "https://xadocs.com/",
-
     "Repos": "https://github.com/xa-btc?tab=repositories"
   },
   "sections": {
@@ -27,10 +26,16 @@
       "M4 2v5m0 9v6M1 7h6v9H1zM15 1v3m0 9v7M12 4h6v9h-6z"
     ],
     [
-      "xa-codex-lb",
-      "XA Codex LB",
-      "Codex load balancing and usage tracking",
-      "M8 1h6v5H8zM11 6v5M3 16v-5h16v5M1 16h5v5H1zM16 16h5v5h-5z"
+      "xa-website-security-checker",
+      "XA Website Security Checker",
+      "Review headers, cookies, forms and TLS",
+      "M11 1L20 5V10Q20 17 11 21Q2 17 2 10V5ZM7 11L10 14L15 8"
+    ],
+    [
+      "xa-github-scraper",
+      "XA GitHub Scraper",
+      "Discord alerts for commits and pull requests",
+      "M5 7V15M17 15V8Q17 5 14 5H10M13 2L10 5L13 8M3 5a2 2 0 1 0 4 0a2 2 0 1 0-4 0M3 17a2 2 0 1 0 4 0a2 2 0 1 0-4 0M15 17a2 2 0 1 0 4 0a2 2 0 1 0-4 0"
     ],
     [
       "xa-devhub",
@@ -39,10 +44,16 @@
       "M1 3h20v16H1zM5 8l3 3-3 3m6 0h5"
     ],
     [
-      "xa-browser-extensions",
-      "XA Extensions",
-      "A directory of XA extensions for Brave",
-      "M1 11a10 10 0 1 0 20 0a10 10 0 1 0-20 0M1 11h20M11 1q-9 10 0 20q9-10 0-20"
+      "xa-codex-organizer",
+      "XA Codex Organizer",
+      "Tile Codex windows and track sessions",
+      "M2 3H20V19H2ZM10 3V19M10 11H20M5 8L7 10L5 12"
+    ],
+    [
+      "xa-codex-lb",
+      "XA Codex LB",
+      "Codex load balancing and usage tracking",
+      "M8 1h6v5H8zM11 6v5M3 16v-5h16v5M1 16h5v5H1zM16 16h5v5h-5z"
     ],
     [
       "xa-wallet-generator",
