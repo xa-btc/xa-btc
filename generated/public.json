@@ -83,7 +83,7 @@
    "name": "xa-btc",
    "stars": 0,
    "forks": 0,
-   "push": "2026-12-28T22:38:56Z",
+   "push": "2026-12-29T07:21:38Z",
    "downloads": 0,
    "languages": {
     "JavaScript": 10790,
@@ -96,7 +96,7 @@
    "forks": 1,
    "push": "2026-12-26T16:12:34Z",
    "tag": "v1.0.1",
-   "downloads": 13,
+   "downloads": 16,
    "languages": {
     "JavaScript": 2848455,
     "Rust": 101795,
