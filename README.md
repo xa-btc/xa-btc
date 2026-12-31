@@ -7,13 +7,13 @@
 <p align="center"><a href="https://github.com/xa-btc/xa-codex-organizer"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/xa-codex-organizer-dark.svg"><img width="49%" alt="XA Codex Organizer — Tile Codex windows and track sessions " src="generated/xa-codex-organizer-light.svg"/></picture></a> <a href="https://github.com/xa-btc/xa-codex-lb"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/xa-codex-lb-dark.svg"><img width="49%" alt="XA Codex LB — Codex load balancing and usage tracking " src="generated/xa-codex-lb-light.svg"/></picture></a></p>
 <p align="center"><a href="https://github.com/xa-btc/xa-wallet-generator"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/xa-wallet-generator-dark.svg"><img width="49%" alt="XA Wallet Generator — Local Bitcoin, Solana and Ethereum wallets " src="generated/xa-wallet-generator-light.svg"/></picture></a> <a href="https://github.com/xa-btc/.skills"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/dot-skills-dark.svg"><img width="49%" alt="XA Skills — Codex workflows for development and review " src="generated/dot-skills-light.svg"/></picture></a></p>
 <h3>Development activity</h3>
-<picture><source media="(prefers-color-scheme: dark)" srcset="generated/calendar-dark.svg"><img width="100%" alt="144 contributions since 2025-12-28" src="generated/calendar-light.svg"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="generated/calendar-dark.svg"><img width="100%" alt="146 contributions since 2025-12-28" src="generated/calendar-light.svg"/></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="generated/stats-dark.svg"><img width="100%" alt="Public repository totals" src="generated/stats-light.svg"/></picture>
 <h3>Languages by code size</h3>
 <picture><source media="(prefers-color-scheme: dark)" srcset="generated/languages-dark.svg"><img width="100%" alt="Language distribution by bytes" src="generated/languages-light.svg"/></picture>
 <h3>Recently pushed</h3>
+<a href="https://github.com/xa-btc/blood">blood</a> · 2026-12-31<br>
 <a href="https://github.com/xa-btc/xa-charts">xa-charts</a> · 2026-12-26<br>
 <a href="https://github.com/xa-btc/vectorcraft">vectorcraft</a> · 2026-12-26<br>
 <a href="https://github.com/xa-btc/.skills">.skills</a> · 2026-12-26<br>
-<a href="https://github.com/xa-btc/xa-website-security-checker">xa-website-security-checker</a> · 2026-12-23<br>
 <p align="center"><sub>Public GitHub data · 2026-12-31 UTC · <a href="https://xadocs.com/">xadocs.com</a></sub></p>

@@ -16,6 +16,29 @@
    }
   },
   {
+   "name": "blood",
+   "stars": 0,
+   "forks": 0,
+   "push": "2026-12-31T14:45:15Z",
+   "downloads": 0,
+   "languages": {
+    "C": 4543777,
+    "Objective-C": 1403267,
+    "Shell": 825431,
+    "JavaScript": 711793,
+    "PowerShell": 689352,
+    "C++": 580223,
+    "Java": 222095,
+    "CSS": 200810,
+    "Rust": 98916,
+    "HLSL": 42845,
+    "GLSL": 29910,
+    "Go": 25202,
+    "Lua": 14847,
+    "HTML": 5027
+   }
+  },
+  {
    "name": "notecraft",
    "stars": 0,
    "forks": 0,
@@ -83,7 +106,7 @@
    "name": "xa-btc",
    "stars": 0,
    "forks": 0,
-   "push": "2026-12-30T19:41:40Z",
+   "push": "2026-12-31T06:44:30Z",
    "downloads": 0,
    "languages": {
     "JavaScript": 10790,
@@ -1764,8 +1787,8 @@
   ],
   [
    "2026-12-31",
-   0
+   1
   ]
  ],
- "total": 144
+ "total": 146
 }
